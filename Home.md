@@ -5,3 +5,4 @@
 |--------|------------------|
 | [wasingun](https://github.com/wasingun) |     |
 | [ivybae](https://github.com/ivybae) | [Azure OpenAI로 ChatGPT와 LLM 시스템 쉽고 빠르게 구축하기](https://product.kyobobook.co.kr/detail/S000215851003) 출간 경험담 공유 및 AI 활용 Q&A |
+| [miranChoi](https://github.com/geberani) | 이직 경험담 공유 & Compose |
