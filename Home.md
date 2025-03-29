@@ -3,7 +3,7 @@
 ### 2025/03/25(화)
 | 발표자 | 주제             |
 |--------|------------------|
-| [hyunjung-choi](https://github.com/hyunjung-choi) | Jetpack Compose 관련 주제 |
+| [hyunjung-choi](https://github.com/hyunjung-choi) | Coroutine 구조적 동시성 |
 | [wasingun](https://github.com/wasingun) |     |
 | [ivybae](https://github.com/ivybae) | [Azure OpenAI로 ChatGPT와 LLM 시스템 쉽고 빠르게 구축하기](https://product.kyobobook.co.kr/detail/S000215851003) 출간 경험담 공유 및 AI 활용 Q&A |
 | [miranChoi](https://github.com/geberani) | 이직 경험담 공유 |
