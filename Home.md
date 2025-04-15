@@ -8,3 +8,8 @@
 | [miranChoi](https://github.com/geberani) | 이직 경험담 공유 |
 | [Meezzi](https://github.com/Meezzi) | 과제 테스트 및 기술 면접 후기 |
 | [yyd3157](https://github.com/yyd3157) | 면접 준비와 취업 후기 |
+
+### 2025/04/15(화)
+| 발표자 | 주제             |
+|--------|------------------|
+| [miranChoi](https://github.com/geberani) | 클린 아키텍처 7-11장 https://docs.google.com/presentation/d/e/2PACX-1vQUyKFoXvQ7QUpP4le3PHHc6IwY_mHIRtzi8eAaobDoTMvkoiJyp-TUWSvpxat3EePgpLCFTBWDUQfm/pub?start=false&loop=false&delayms=3000 |
